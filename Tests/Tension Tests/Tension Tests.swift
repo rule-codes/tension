@@ -1,0 +1,27 @@
+import Force
+import Space
+import Tension
+import Testing
+
+enum `Tension Tests` {}
+
+extension `Tension Tests` {
+    @Suite struct `Surface tension is a kind of quantity in newtons per metre` {
+        @Test func `Its dimension is mass: 1, time: -2`() {
+            #expect(Tension.Surface.dimension == Quantity.Dimension(mass: 1, time: -2))
+        }
+
+        @Test func `Its dimension is a force per length of edge`() {
+            #expect(Tension.Surface.dimension == Force.dimension / Measure<1, Space.Physical>.dimension)
+        }
+
+        @Test func `An amount given in newtons per metre keeps its scalar`() {
+            #expect(Tension.Surface.amount(2.5).underlying == 2.5)
+        }
+
+        @Test func `Amounts add and scale as their scalars do`() {
+            #expect(Tension.Surface.amount(1.5) + Tension.Surface.amount(2.5) == Tension.Surface.amount(4.0))
+            #expect(Tension.Surface.amount(1.5) * 2.0 == Tension.Surface.amount(3.0))
+        }
+    }
+}

@@ -1,0 +1,9 @@
+description: "Tension for Swift: surface tension, force per length, as a kind of quantity."
+topics:
+  - primitives
+  - quantity
+  - physics
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms
