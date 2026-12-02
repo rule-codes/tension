@@ -12,7 +12,7 @@ extension `Tension Tests` {
         }
 
         @Test func `Its dimension is a force per length of edge`() {
-            #expect(Tension.Surface.dimension == Force.dimension / Measure<1, Space.Physical>.dimension)
+            #expect(Tension.Surface.dimension == Force.dimension / Space::Space.Measure<1, Space.Physical>.dimension)
         }
 
         @Test func `An amount given in newtons per metre keeps its scalar`() {
