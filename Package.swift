@@ -18,6 +18,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/quantity", branch: "main"),
         .package(url: "https://github.com/rule-codes/force", branch: "main"),
         .package(url: "https://github.com/rule-codes/space", branch: "main"),
+        .package(url: "https://github.com/rule-codes/stiffness", branch: "main"),
     ],
     targets: [
         .target(
@@ -32,6 +33,7 @@ let package = Package(
                 .target(name: "Tension"),
                 .product(name: "Force", package: "force"),
                 .product(name: "Space", package: "space"),
+                .product(name: "Stiffness", package: "stiffness"),
             ]
         ),
     ],
