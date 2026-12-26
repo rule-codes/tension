@@ -1,5 +1,5 @@
 extension Tension {
-    @frozen public enum Surface {}
+    public enum Surface {}
 }
 
 extension Tension.Surface: Quantity.Kind {

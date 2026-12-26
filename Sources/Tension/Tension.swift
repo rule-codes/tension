@@ -1,1 +1,1 @@
-@frozen public enum Tension {}
+public enum Tension {}
